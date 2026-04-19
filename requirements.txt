@@ -1,0 +1,5 @@
+openai
+chromadb
+typer
+rich
+python-dotenv

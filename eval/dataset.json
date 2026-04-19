@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What built-in data types does Python provide for programs?",
+    "expected_sources": ["python_basics.md"]
+  },
+  {
+    "question": "How does a for loop iterate over sequences like lists in Python?",
+    "expected_sources": ["python_basics.md"]
+  },
+  {
+    "question": "How are Python functions defined with def and default parameters?",
+    "expected_sources": ["python_basics.md"]
+  },
+  {
+    "question": "What is SQL injection and how do parameterized queries defend against it?",
+    "expected_sources": ["web_security.md"]
+  },
+  {
+    "question": "How does HTTPS use TLS to encrypt data between client and server?",
+    "expected_sources": ["web_security.md"]
+  },
+  {
+    "question": "What are stored, reflected, and DOM-based cross-site scripting attacks?",
+    "expected_sources": ["web_security.md"]
+  },
+  {
+    "question": "How does Typer use type hints for CLI arguments and options?",
+    "expected_sources": ["typer_library.md"]
+  },
+  {
+    "question": "How do you build a Rich Table with columns for ranked search results?",
+    "expected_sources": ["rich_library.md"]
+  },
+  {
+    "question": "Why is the Typer plus Rich pattern a good fit for RAG workflows?",
+    "expected_sources": ["typer_rich_together.md"]
+  }
+]
